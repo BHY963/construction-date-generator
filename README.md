@@ -27,3 +27,7 @@ pyinstaller --noconfirm --clean 日期生成器.spec
 ```
 
 产物：`dist\日期生成器.exe`（单文件，约 25 MB）。依赖：`pyinstaller`、`ttkbootstrap`、`openpyxl`。
+
+## 许可
+
+本项目采用 [MIT License](LICENSE) 开源。
